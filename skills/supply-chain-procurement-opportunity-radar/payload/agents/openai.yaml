@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "供应链招投标采购机会雷达"
+display_name_en: "Supply Chain Procurement Opportunity Radar"
+short_description: "发现采购库存仓储物流配送协同平台及供应链运营服务机会"
+description: "查询供应链综合服务、采购执行、库存仓储、物流配送、协同平台及运营外包公告；默认全国近30天第1页，分析最多5页样本。"
+default_prompt: "使用 $supply-chain-procurement-opportunity-radar 查找供应链招投标采购机会，按公告原文核验服务环节、责任边界、行业场景、资格和金额口径。"
+examples_zh:
+  - "查全国近30天供应链招投标采购公告，先看第1页。"
+  - "查广东供应链综合服务项目，区分采购代理、库存、仓储、运输配送和协同平台责任。"
+  - "分析近6个月供应链公告的地区、行业场景、服务环节、采购阶段和金额口径分布，说明样本范围。"
+examples_en:
+  - "Find nationwide supply-chain tender and procurement notices from the past 30 days, starting with page one."
+  - "Find integrated supply-chain service projects in Guangdong, distinguishing procurement agency, inventory, warehousing, transport-distribution, and collaboration-platform responsibilities."
+  - "Analyze the regional, industry-scenario, service-stage, procurement-stage, and amount-basis distribution of supply-chain notices over six months, stating the sample scope."
+interface:
+  display_name: "供应链招投标采购机会雷达"
+  short_description: "发现采购库存仓储物流配送协同平台及供应链运营服务机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $supply-chain-procurement-opportunity-radar 查找供应链招投标采购机会。"
